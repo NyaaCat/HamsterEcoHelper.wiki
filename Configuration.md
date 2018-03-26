@@ -132,3 +132,5 @@ search:
 __class__: cat.nyaa.HamsterEcoHelper.Configuration
 database_version: 1
 ```
+
+`en_US.yml` - message translations file. Use this file to customize your messages, add formatting codes, etc.

@@ -6,7 +6,7 @@ Hold item(s) and type
 /heh auc [base price] [step price] [reversal price (optional)]
 ```
 
-to start an auction of this item.
+to start an auction of this item. Hover mouse to the item name will be able to see item details (tooltip).
 
 Other players can respond to the auction by using:
 

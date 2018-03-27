@@ -59,3 +59,5 @@ To manually start a system auction or requisition:
 ```
 /heh requisition runreq [id|optional]
 ```
+
+System will automatically starts auction or requisition event when enough players online from time to time, based on system balance.

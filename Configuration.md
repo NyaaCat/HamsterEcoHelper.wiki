@@ -84,11 +84,11 @@ signshop:
 # amount of shop signs a player can create. Permission node: heh.signshop_sign_limit.[group]
   sign_limit:
     default: 8
-    vip: 12
+    vip: 16
 # amount of slots in sign shops a player can use. Permission node: heh.signshop_slot_limit.[group]
   slot_limit:
-    default: 42
-    vip: 45
+    default: 27
+    vip: 54
 
 ads:
 # ticks to wait before broadcast next ads

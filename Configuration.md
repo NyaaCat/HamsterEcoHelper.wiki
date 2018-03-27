@@ -18,6 +18,8 @@ market_offer_fee: 39
 # fee to collect from seller for each slot of item placed in global market. Use to prevent abuse
 market_placement_fee: 9
 # how many slots in global market a player can use. permission node: heh.offer.[group]
+# ATTENTION! This group is not associated with permission groups.
+# You must implicitly add heh.offer.[group] to a permission group or it will not work.
 marketSlot:
   default: 6
   vip: 12

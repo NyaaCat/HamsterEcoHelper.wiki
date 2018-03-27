@@ -11,6 +11,16 @@ language: en_US
 # default timeout after each new bid placed.
 bidTimeoutTicks: 600
 
+# percent tax for global market
+market_tax: 8
+# fee to collect from seller for each slot of item offered to global market. Use to prevent abuse
+market_offer_fee: 39
+# fee to collect from seller for each slot of item placed in global market. Use to prevent abuse
+market_placement_fee: 9
+# how many slots in global market a player can use. permission node: heh.offer.[group]
+marketSlot:
+  default: 6
+  vip: 12
 # play sound when purchase items?
 marketPlaySound: true
 # send broadcast when new item is offered to the global market? 
@@ -43,17 +53,6 @@ requisitionMaxDelayTicks: 36000
 # same as above
 auctionMaxDelayTicks: 72000
 auctionIntervalTicks: 72000
-
-# percent tax for global market
-market_tax: 8
-# fee to collect from seller for each slot of item offered to global market. Use to prevent abuse
-market_offer_fee: 39
-# fee to collect from seller for each slot of item placed in global market. Use to prevent abuse
-market_placement_fee: 9
-# how many slots in global market a player can use. permission node: heh.offer.[group]
-marketSlot:
-  default: 6
-  vip: 12
 
 # enable system balance to help economy
 enable_balance: true

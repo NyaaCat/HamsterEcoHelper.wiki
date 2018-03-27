@@ -46,4 +46,4 @@ Other players can sell to this player by holding the items in hand and type
 /heh sell [amount]
 ```
 
-Leave `amount` to blank to sell maximum possible amount in hand.
+Leave `amount` blank to sell maximum possible amount in hand.

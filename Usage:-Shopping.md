@@ -107,3 +107,27 @@ Create a chest, and type:
 And right click on the chest to setup lotto storage.
 
 You need to add items to this chest first. When other players right click on your lotto sign, a random slot of items in this chest will be given to the corresponding player.
+
+## Search
+
+You may search for any product currently on sale in sign shops.
+
+Command:
+
+```
+/heh search keyword [option:value]
+```
+
+Available options:
+
+* `i` or `item`: item name or ID, query for specified item only
+* `p` or `player`: player ID, query for specified player only
+* `r` or `range`: query for signs in a limited distance from you.
+* `a` or `advanced`: advanced options:
+  * `ench`: search enchants
+  * `enchonly`: search only enchants
+  * `lore`: search lore
+  * `loreonly`: search lore only
+  * Use `|` to split options, e.g., `ench|lore`
+* If there're multiple page results, use `/heh searchpage [page]` to view specified page.
+

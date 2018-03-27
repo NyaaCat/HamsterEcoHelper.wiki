@@ -20,4 +20,4 @@ Then confirm
 
 The text will be advertised to server and display 400 times.
 
-Players would not like to see ads may use `/heh ads mute` to mute ads just for them. However, ads muted players cannot publish advertisements, already advertised ads will be suspended as well.
+Players would not like to see ads may use `/heh ads mute` to mute ads just for them. However, ads muted players cannot publish advertisements, their already advertised ads will be suspended as well.

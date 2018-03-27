@@ -6,7 +6,19 @@ Hold item(s) and type
 /heh auc [base price] [step price] [reversal price (optional)]
 ```
 
-To start an auction of this item.
+to start an auction of this item.
+
+Other players can respond to the auction by using:
+
+```
+/heh bid [price]
+```
+
+or short hand to place minimum bid:
+
+```
+/heh bid min
+```
 
 ## Requisition
 
@@ -27,3 +39,11 @@ When you have such item, hold it in hand and use
 ```
 /heh req hand [unit price] [amount]
 ```
+
+Other players can sell to this player by holding the items in hand and type 
+
+```
+/heh sell [amount]
+```
+
+Leave `amount` to blank to sell maximum possible amount in hand.

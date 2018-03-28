@@ -30,7 +30,7 @@ In this way, cash in server will not disappear but stored in system balance, and
 ##### Installation
 
 1. Download [LangUtils](https://github.com/MascusJeoraly/LanguageUtils/releases) and [NyaaCore](https://github.com/NyaaCat/NyaaCore/releases) to your server `plugins` folder.
-2. [Optional] Download [NyaaUtils](https://github.com/NyaaCat/NyaaCore/releases/download/v4.1.72-mc1.12/NyaaCore-v4.1.72-mc1.12.jar) to your server `plugins` folder.
+2. [Optional] Download [NyaaUtils](https://github.com/NyaaCat/NyaaUtils/releases) to your server `plugins` folder.
 3. Download HamsterEcoHelper to your server `plugins` folder.
 4. Restart your server, and edit configuration files.
 5. Use `/heh force-load` to forcibly load new config when finished editing.
